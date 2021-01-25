@@ -1,1 +1,1 @@
-Welcome to the travel wiki!
+Welcome to the Multi-Person travel app wiki!
